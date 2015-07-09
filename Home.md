@@ -4,3 +4,4 @@ This extension lets you connect your Magento website users to Constant Contact. 
 
 <img src="https://raw.githubusercontent.com/aydus/ConstantContact/master/md/configuration.png" />
 
+The required fields are Enabled, Access Key, Access Token and General Contact List. Once these are set, the extension is configured. When a Magento user subscribes to the newsletter, they will be subscribed to the configured General Contact List.  
